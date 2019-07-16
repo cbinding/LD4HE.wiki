@@ -1,4 +1,4 @@
-Linked Data for the Historic Environment (LD4HE) project
+Linked Data for the Historic Environment (LD4HE) project.
 Table of contents: 
 
 * [Data model](./ld4he-model.md)
