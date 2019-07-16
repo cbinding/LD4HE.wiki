@@ -1,6 +1,6 @@
 A time-span defines the temporal extent of an activity such as an [investigation](./Investigation).
  
-![timespan](../diagrams/ld4he-timespan.svg)
+![timespan](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-timespan.svg)
 
 ```turtle
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
