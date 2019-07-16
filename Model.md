@@ -1,9 +1,6 @@
-# Model
-***
+The [dataset](./Dataset) is composed of a number of [records](./Record) referring to [investigations](./Investigation). Investigations are carried out by [organizations](./Organization) at [sites](./Site) during [time-spans](./Timespan). Investigations encompass many activities, including [report](./Report) production.
 
-The [dataset](./ld4he-dataset.md) is composed of a number of [records](./ld4he-record.md) referring to [investigations](./ld4he-investigation.md). Investigations are carried out by [organizations](./ld4he-organization.md) at [sites](./ld4he-site.md) during [time-spans](./ld4he-timespan.md). Investigations encompass many activities, including [report](./Report) production.
-
-![model](../diagrams/ld4he-model.svg)
+![model](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-model.svg)
 
 ```turtle
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
