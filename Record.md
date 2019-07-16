@@ -1,6 +1,6 @@
 A single OASIS record, a component of the full OASIS [dataset](./Dataset). OASIS records refer to [investigations](./Investigation)
  
-![dataset](../diagrams/ld4he-oasis-record.svg)
+![dataset](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-oasis-record.svg)
 
 ```turtle
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
