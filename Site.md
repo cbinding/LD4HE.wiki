@@ -1,6 +1,6 @@
 A site represents the location for an [investigation](./Investigation)
  
-![dataset](../diagrams/ld4he-site.svg)
+![dataset](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-site.svg)
 
 ```turtle
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
