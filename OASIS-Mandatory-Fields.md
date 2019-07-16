@@ -37,6 +37,3 @@
 | 70       | Research outcomes        | Use selection from Research Frameworks list (non-LOD at time of writing) |
 | OASIS+   | Solid geology            | If Geophysical module completed. Will use data from http://data.bgs.ac.uk/downloads.html |
 | OASIS+   | Drift geology            | If Geophysical module completed. Will use data from http://data.bgs.ac.uk/downloads.html |
-
-***
-[\[back to index\]](./ld4he-index.md)
