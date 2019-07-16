@@ -1,6 +1,6 @@
-A report is produced as part of an [investigation](./ld4he-investigation.md)
+A report is produced as part of an [investigation](./Investigation.md)
  
-![dataset](../diagrams/ld4he-oasis-report.svg)
+![report](../diagrams/ld4he-oasis-report.svg)
 
 ```turtle
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
