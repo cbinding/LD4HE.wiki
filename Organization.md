@@ -1,6 +1,6 @@
 An organization is any group involved in undertaking project activities such as [investigations](./Investigation). Examples of organizations are contractors, HERs, national bodies, local authorities, data aggregators, report authors, publishers etc.
  
-![organization](../diagrams/ld4he-organization.svg)
+![organization](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-organization.svg)
 
 ```turtle
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
