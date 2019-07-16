@@ -1,6 +1,6 @@
 A person is a member of an [organization](./Organization) involved in undertaking project activities such as [investigations](./Investigation). 
  
-![person](../diagrams/ld4he-person.svg)
+![person](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-person.svg)
 
 ```turtle
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
