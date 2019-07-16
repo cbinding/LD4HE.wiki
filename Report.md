@@ -1,4 +1,4 @@
-A report is produced as part of an [investigation](./Investigation.md)
+A report is produced as part of an [investigation](./Investigation)
  
 ![report](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-oasis-report.svg)
 
