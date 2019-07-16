@@ -1,6 +1,3 @@
-# Investigation
-***
-
 Investigative activity taking place on a [site](./Site) is carried out by an [organization](./Organization) during a specific [time-span](./Timespan).
  
 ![investigation](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-investigation.svg)
