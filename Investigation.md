@@ -3,7 +3,7 @@
 
 Investigative activity taking place on a [site](./Site) is carried out by an [organization](./Organization) during a specific [time-span](./Timespan).
  
-![investigation](../diagrams/ld4he-investigation.svg)
+![investigation](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-investigation.svg)
 
 ```turtle
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
