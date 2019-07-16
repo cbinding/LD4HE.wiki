@@ -1,6 +1,6 @@
 The entire OASIS dataset of metadata. The dataset is composed of [records](./Record).
 
-![dataset](../diagrams/ld4he-oasis-dataset.svg)
+![dataset](https://github.com/cbinding/LD4HE/blob/master/diagrams/ld4he-oasis-dataset.svg)
 
 ```turtle
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
